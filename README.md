@@ -1,3 +1,21 @@
+# AetherML
+
+AetherML is a React and TypeScript web app for learning machine learning concepts. It includes a dashboard, topic pages, a library and an AI tutor.
+
+## Local development
+
+Install Node.js and npm, then run `npm install` and `npm run dev` from the repository root.
+
+For the AI tutor, copy `.env.example` to `.env` and set `VITE_GEMINI_API_KEY`.
+
+Vite exposes `VITE_` variables to browser code. Do not put secrets that must remain private in the client bundle, and do not commit your `.env` file.
+
+## Other scripts
+
+Run `npm run build` to build, `npm run lint` to lint, and `npm run preview` to preview the build.
+
+---
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
